@@ -63,7 +63,7 @@
   "resolutions": {
     "rimraf": "^4.0.0",
     "router": "2.2.0",
-    "glob": "^13.0.0"
+    "glob": "^14.0.0"
   },
   "nyc": {
     "report-dir": "coverage",
